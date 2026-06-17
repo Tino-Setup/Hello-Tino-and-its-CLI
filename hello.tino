@@ -1,0 +1,118 @@
+{
+    "tino_version": "1.0",
+    "app_name": "Hello Tino",
+    "app_type": "GUI",
+    "executable": "dist/Hello Tino/Hello Tino",
+    "icon": "../Wizard/Tino Wizard.png",
+    "install_dir": "/opt/hello-tino",
+    "exe_path": "/usr/local/bin/hello-tino",
+    "icon_path": "/usr/share/icons/hello-tino.png",
+    "desktop_path": "/usr/share/applications",
+    "version": "1.0.0",
+    "description": "A beautiful hello Tino example app for Tino Setup",
+    "homepage": "https://www.github.com/Tino-Setup",
+    "author": "Motagamwala Taha Arif Ali",
+    "license_file": "License.txt",
+    "pre_install_information_file": null,
+    "post_install_information_file": null,
+    "installer_icon": null,
+    "uninstaller_icon": null,
+    "files": [
+        "../Wizard/Tino Wizard.png",
+        "dist/Hello Tino/Hello Tino"
+    ],
+    "folders": [
+        "dist/Hello Tino/_internal"
+    ],
+    "desktop": {
+        "enabled": true,
+        "comment": "My hello world app",
+        "categories": "Utility;",
+        "extra_keys": [
+            {
+                "key": "Terminal",
+                "value": "false"
+            },
+            {
+                "key": "StartupWMClass",
+                "value": "Hello"
+            }
+        ],
+        "extra_entries": [
+            {
+                "name": "Hello World",
+                "attributes": [
+                    {
+                        "key": "Name",
+                        "value": "Hello World"
+                    },
+                    {
+                        "key": "Exec",
+                        "value": "World"
+                    }
+                ]
+            }
+        ],
+        "executable_args": ""
+    },
+    "installer_profiles": {
+        "custom": {
+            "enabled": true,
+            "type": "custom",
+            "additional_tasks": [],
+            "pre_install_script": "",
+            "post_install_script": "",
+            "pre_uninstall_script": "",
+            "post_uninstall_script": ""
+        }
+    },
+    "compression_type": "lzma",
+    "compression_level": 9,
+    "localizations": {
+        "en_US": {
+            "language_label": "English",
+            "app_name": "Hello Tino",
+            "description": "A beautiful hello Tino example app for Tino Setup",
+            "license_file": "License.txt",
+            "pre_install_information_file": "",
+            "post_install_information_file": "",
+            "additional_tasks": {}
+        },
+        "es_ES": {
+            "language_label": "espa\u00f1ol (Spanish)",
+            "app_name": "Hola Tino.",
+            "description": "Una hermosa aplicaci\u00f3n de ejemplo Hola, Tino para Tino Setup.",
+            "license_file": "",
+            "pre_install_information_file": "",
+            "post_install_information_file": "",
+            "additional_tasks": {}
+        },
+        "hi_IN": {
+            "language_label": "\u0939\u093f\u0928\u094d\u0926\u0940 (India)",
+            "app_name": "\u0939\u0948\u0932\u094b Tino",
+            "description": "Tino \u0938\u0947\u091f\u0905\u092a \u0915\u0947 \u0932\u093f\u090f \u090f\u0915 \u092c\u0947\u0939\u0924\u0930\u0940\u0928 'Hello Tino' \u0909\u0926\u093e\u0939\u0930\u0923 \u0910\u092a\u0964",
+            "license_file": "",
+            "pre_install_information_file": "",
+            "post_install_information_file": "",
+            "additional_tasks": {}
+        },
+        "fr_FR": {
+            "language_label": "fran\u00e7ais (French)",
+            "app_name": "Bonjour Tino",
+            "description": "Une belle application d'exemple Hello Tino pour Tino Setup",
+            "license_file": "",
+            "pre_install_information_file": "",
+            "post_install_information_file": "",
+            "additional_tasks": {}
+        },
+        "zh_CN": {
+            "language_label": "\u7b80\u5316\u5b57 (China)",
+            "app_name": "\u4f60\u597d Tino",
+            "description": "\u4e00\u4e2a\u7cbe\u7f8e\u7684 Tino Setup \u201cHello Tino\u201d \u793a\u4f8b\u5e94\u7528",
+            "license_file": "",
+            "pre_install_information_file": "",
+            "post_install_information_file": "",
+            "additional_tasks": {}
+        }
+    }
+}
