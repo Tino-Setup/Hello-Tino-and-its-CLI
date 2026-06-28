@@ -25,8 +25,8 @@
     ],
     "desktop": {
         "enabled": false,
-        "comment": "My hello world app",
-        "categories": "Utility;",
+        "comment": "",
+        "categories": "",
         "extra_keys": [],
         "extra_entries": [],
         "executable_args": ""
